@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    padding: 50px;
+    grid-auto-rows: 40px;
+    gap: 15px;
+    background-color: rgb(202, 194, 194);
+    margin: 50px;
+}
+
+
+.img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+
+}
+
+.light{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 10px;
+    
+}
+.card-a{
+    grid-column-start: 1;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 5;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        align-self: center;
+        text-align: center;
+        
+}
+
+.font{
+      color: gray;
+    font-size: 12px;
+}
+
+.dark{
+    background-color: aliceblue;
+    color: gray;
+    font-size: 12px;
+    border-radius: 10px;
+    padding: 20px 25px 20px 25px;
+}
+
+.card-b{
+    grid-column-start: 4;
+        grid-column-end: 7;
+        grid-row-start: 1;
+        grid-row-end: 6;
+         display: flex;
+        flex-direction: column;
+        gap: 18px;
+        align-self: center;
+        text-align: center;
+}
+
+.symbol{
+    font-size: 30px;
+}
+.padding{
+   
+    padding: 20px 0 0 20px;
+
+    
+}
+
+.card-c{
+    grid-column-start: 7;
+        grid-column-end: 10;
+        grid-row-start: 1;
+        grid-row-end: 3;
+        display: flex;
+        background-color: aliceblue;
+        align-self: center;
+ border-radius: 10px;
+       
+}
+.card-d{
+    grid-column-start: 10;
+        grid-column-end: 13;
+        grid-row-start: 1;
+        grid-row-end: 4;
+        align-self: center;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+    gap: 10px;
+}
+
+.direction{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    padding-left: 20px;
+}
+
+.card-e{
+    grid-column-start: 1;
+        grid-column-end: 4;
+        grid-row-start: 5;
+        grid-row-end: 8;
+        display: flex;
+        flex-direction: column;
+        /* gap: 5px; */
+        align-self: center;
+        /* text-align: center; */
+        background-color: aliceblue;
+        padding: 20px;
+        border-radius: 10px;
+}
+
+.e-dark{
+    color: gray;
+    font-size: 12px;
+}
+
+.card-f{
+    grid-column-start: 7;
+        grid-column-end: 10;
+        grid-row-start: 3;
+        grid-row-end: 6;
+        display: flex;
+        background-color: aliceblue;
+        align-self: center;
+ border-radius: 10px;
+}
+
+
+
+.f-dark{
+    text-align: center;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.card-g{
+    grid-column-start: 10;
+        grid-column-end: 13;
+        grid-row-start: 4;
+        grid-row-end: 7;
+        background-color: aliceblue;
+        border-radius: 10px;
+}
+
